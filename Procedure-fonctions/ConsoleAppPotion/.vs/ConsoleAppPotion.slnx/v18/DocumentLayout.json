@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\rlebonlegay\\Documents\\Programmation\\Programmation-dotnet-SIO1\\Procedure-fonctions\\ConsoleAppPotion\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8DAF938C-B6C7-4B49-9A1B-68EEF658A86E}|ConsoleAppPotion\\ConsoleAppPotion.csproj|c:\\users\\rlebonlegay\\documents\\programmation\\programmation-dotnet-sio1\\procedure-fonctions\\consoleapppotion\\consoleapppotion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8DAF938C-B6C7-4B49-9A1B-68EEF658A86E}|ConsoleAppPotion\\ConsoleAppPotion.csproj|solutionrelative:consoleapppotion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{36F1B364-6725-440A-1FE3-D15D42A40703}|ConsoleAppPotion\\ConsoleAppPotion.csproj|c:\\users\\rlebonlegay\\documents\\programmation\\programmation-dotnet-sio1\\procedure-fonctions\\consoleapppotion\\consoleapppotion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36F1B364-6725-440A-1FE3-D15D42A40703}|ConsoleAppPotion\\ConsoleAppPotion.csproj|solutionrelative:consoleapppotion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -24,7 +24,7 @@
               "RelativeDocumentMoniker": "ConsoleAppPotion\\Program.cs",
               "ToolTip": "C:\\Users\\rlebonlegay\\Documents\\Programmation\\Programmation-dotnet-SIO1\\Procedure-fonctions\\ConsoleAppPotion\\ConsoleAppPotion\\Program.cs",
               "RelativeToolTip": "ConsoleAppPotion\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAA6AAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-10T13:26:45.448Z",
               "EditorCaption": ""
